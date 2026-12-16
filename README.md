@@ -1,6 +1,6 @@
 # MOSAIC — Open Character Training: Superpowers
 
-**MOSAIC** is an open-source character engine built to represent the full, complex range of humanity: a system for creating research-grounded child characters (ages 0-17) for animation and interactive media, built on a replication of [Open Character Training](https://arxiv.org/abs/2411.00027). A project of [The Kes Foundation](https://thekesfoundation.org/#/superpowers).
+**MOSAIC** is an open-source character engine built to represent the full, complex range of humanity: a system for creating research-grounded child characters (ages 0-17) for animation and interactive media, built on a replication of [Open Character Training](https://arxiv.org/abs/2511.01689). A project of [The Kes Foundation](https://thekesfoundation.org/#/superpowers).
 
 One core asset, two products:
 
@@ -35,6 +35,15 @@ scripts/generate_pairs.py  (optional) DPO pairs → Tinker training → evaluate
 **Abena** (pilot, composed): 12 years old, second-generation Ghanaian American in Columbus, eldest daughter of three. Receptive bilingual in Twi. Meets her responsibilities with dry competence and keeps a private ledger of what they cost her.
 
 **Mateo** (pilot, composed): 5 years old, Dominican American in Mott Haven, the Bronx. Spanish at home, Spanglish at school. ADHD, hyperactive-impulsive presentation, hyperfocuses on buses. Raised by his mother and abuela.
+
+## Parent Co-Play (in development)
+
+MOSAIC is being extended so a parent and a young child can play together with a consistent, child-safe character. Two open parts are in development alongside the character engine:
+
+- **Child-turn detector:** notices partial words, long pauses and picture-board taps, so the character waits instead of cutting a child off.
+- **Pacing layer:** fades support as the child gains confidence, with the parent in the loop.
+
+The system is model-agnostic and designed to run on modest local hardware, so families control their children's data.
 
 ## Why This Matters
 
@@ -73,14 +82,19 @@ notebooks/         # Analysis, charts, side-by-side comparisons
 
 ## Results
 
-_In progress. 10-week research timeline starting July 2026._
+_Status (December 2026): pre-launch, no users yet._ The repo holds two hand-written character constitutions (James, Miles), two composed pilot characters (Abena, Mateo), cited knowledge files, a 100-entry evaluation gold set, and the preference-data, composition and evaluation scripts. Next: training runs on Tinker and in-character and safety scores measured against a prompted baseline. Results, including null results, will be published here.
 
 ## Dataset
 
-All generated scenario pairs will be released publicly under CC BY 4.0. This is the first open dataset for training character-consistent AI representations of autistic and neurodivergent children.
+All generated scenario pairs will be released publicly under CC BY 4.0, as an open dataset for training character-consistent AI representations of autistic and neurodivergent children.
+
+## License
+
+- Code: [MIT](LICENSE)
+- Data, character bibles, constitutions and knowledge files: [CC BY 4.0](LICENSE-DATA)
 
 ## References
 
-- [Open Character Training paper](https://arxiv.org/abs/2411.00027)
+- [Open Character Training paper](https://arxiv.org/abs/2511.01689) (Maiya, Bartsch, Lambert & Hubinger, 2025), [code](https://github.com/maiush/OpenCharacterTraining)
 - [Thinking Machines Lab — Tinker](https://thinkingmachines.ai)
 - [LoRA Without Regret](https://thinkingmachines.ai/blog/lora/), hyperparameter guidance used in training
