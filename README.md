@@ -2,6 +2,8 @@
 
 **MOSAIC** is an open-source character engine built to represent the full, complex range of humanity: a system for creating research-grounded child characters (ages 0-17) for animation and interactive media, built on a replication of [Open Character Training](https://arxiv.org/abs/2511.01689). A project of [The Kes Foundation](https://thekesfoundation.org/#/superpowers).
 
+Maintained by The Kes Foundation (Columbia, MD), https://thekesfoundation.org.
+
 One core asset, two products:
 
 1. **Character Bible Generator.** Describe a child in a sentence ("a second-generation Ghanaian American eldest daughter of three," "a 5-year-old Dominican kid from Mott Haven with ADHD") and get a complete character bible: appearance sheet, behavioral constitution, voice guide, scenario seeds, and evaluation criteria. Bibles are consumed by human animators and writers, and compile into consistency prompts for AI video tools.
@@ -36,14 +38,15 @@ scripts/generate_pairs.py  (optional) DPO pairs → Tinker training → evaluate
 
 **Mateo** (pilot, composed): 5 years old, Dominican American in Mott Haven, the Bronx. Spanish at home, Spanglish at school. ADHD, hyperactive-impulsive presentation, hyperfocuses on buses. Raised by his mother and abuela.
 
-## Parent Co-Play (in development)
+## Parent Co-Play (planned)
 
-MOSAIC is being extended so a parent and a young child can play together with a consistent, child-safe character. Two open parts are in development alongside the character engine:
+MOSAIC is being extended to support parent-led play between a caregiver and a young child. The planned design keeps the AI on the caregiver's side:
 
-- **Child-turn detector:** notices partial words, long pauses and picture-board taps, so the character waits instead of cutting a child off.
-- **Pacing layer:** fades support as the child gains confidence, with the parent in the loop.
+- **The child never talks to an AI.** Activities are played off-screen, between the caregiver and the child. No child audio or video is recorded or sent, and there is no open-ended chat.
+- **Caregiver setup and logging:** a caregiver enters the child's age, how the child communicates, three interests and the day's sensory mode, gets three short activities, and logs how practice went in 3 taps. The next day's activities adapt to those logs.
+- **Play packs and validation:** episode scripts become parent-led play packs reviewed by a speech-language pathologist, and a MOSAIC-based validator checks generated lines against each character's rules and the safety rules below.
 
-The system is model-agnostic and designed to run on modest local hardware, so families control their children's data.
+This part is in design; none of it is built in this repo yet. The character engine is model-agnostic.
 
 ## Why This Matters
 
